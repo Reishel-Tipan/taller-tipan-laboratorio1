@@ -101,7 +101,6 @@ describe('PersonaService - Integracion', () => {
 
     await expect(service.create(duplicado)).rejects.toThrow(ConflictException);
 
-    // ÚNICAMENTE para provocar el fallo del pipeline
-    expect(await repo.count()).toBe(2);
+    expect(await repo.count()).toBe(1);
   });
 });
