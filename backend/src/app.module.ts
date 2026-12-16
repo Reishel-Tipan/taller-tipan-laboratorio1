@@ -1,6 +1,7 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { AuthModule } from './auth/auth.module.js';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { PersonaModule } from './persona/persona.module.js';
@@ -25,6 +26,7 @@ import { RolModule } from './rol/rol.module.js';
         synchronize: false,
       }),
     }),
+    AuthModule,
     PersonaModule,
     RolModule,
   ],
